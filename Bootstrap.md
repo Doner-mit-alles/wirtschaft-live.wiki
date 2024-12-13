@@ -8,7 +8,7 @@ Zum Arbeiten wollen wir diese Kästen verwenden damit wir schon eine mobile Aufb
 Dazu geht ihr einfach in die Komponente BootstrapTemplate.vue und sucht euch eure Stelle aus. 
 Beispiel: 
 
-Jemand möchte das Kontaktformular bauen, sucht sich den Part mit Kontaktformular raus, hier:
+Jemand möchte das Kontaktformular bauen, sucht sich den Part in der vue mit Kontaktformular raus, hier:
 
 ```
 <div class="row g-3 mb-4">
