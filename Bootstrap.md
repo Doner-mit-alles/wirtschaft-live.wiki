@@ -4,7 +4,7 @@ Es existiert eine Bootstrap Komponente in unserem Projekt unter 'src/components/
 
 Zum Arbeiten wollen wir diese Kästen verwenden damit wir schon eine mobile Aufbereitung haben und einen immer gleichen Abstand zu den Seiten.
 
-## Das ideale Vorgehen:
+## Das ideale Vorgehen
 Dazu geht ihr einfach in die Komponente BootstrapTemplate.vue und sucht euch eure Stelle aus. 
 Beispiel: 
 
