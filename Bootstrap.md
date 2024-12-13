@@ -1,6 +1,6 @@
 # Wie wir mit Bootstrap arbeiten
 
-Es existiert eine Bootstrap Komponente in unserem Projekt unter 'src/components/BootstrapTemplate.vue. Dies enthält die grobe Struktur der Seite, dargestellt mit Kästen.
+Es existiert eine Bootstrap Komponente in unserem Projekt unter 'src/components/BootstrapTemplate.vue'. Dies enthält die grobe Struktur der Seite, dargestellt mit Kästen.
 
 Zum Arbeiten wollen wir diese Kästen verwenden damit wir schon eine mobile Aufbereitung haben und einen immer gleichen Abstand zu den Seiten.
 
