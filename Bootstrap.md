@@ -12,7 +12,7 @@ Jemand möchte das Kontaktformular bauen, sucht sich den Part mit Kontaktformula
 
 ```
 <div class="row g-3 mb-4">
-    <div class="col bg-dark text-white text-center p-3">
+    <div class="col-12 bg-dark text-white text-center p-3">
       Kontaktformular (100%)
     </div>
 </div>
