@@ -56,6 +56,7 @@ Der container muss nicht nochmal gesetzt werden, was benötigt wird sind die row
     <TextAndImageTemplate />
 </main>
 ```
+Ausgeschlossen ist hier der Header und der Hintergrund da diese aus dem Muster ausbrechen und seperat angelegt werden muss.
 
 Hinter diesen "Abkürzungen" steckt übrigens eine Menge CSS. Eine row setzt zum Beispiel (plus weitere schöne Sachen):
 
@@ -64,7 +65,6 @@ display: flex;
 flex-wrap: wrap;
 ```
 
-Ausgeschlossen ist hier später der Header und der Hintergrund da diese aus dem Muster ausbrichen und seperat angelegt werden muss.
 
 Wichtig für Bootstrap ist:
 
