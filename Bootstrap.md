@@ -15,7 +15,7 @@ Jemand möchte das Kontaktformular bauen, sucht sich den Part mit Kontaktformula
     <div class="col bg-dark text-white text-center p-3">
       Kontaktformular (100%)
     </div>
-  </div>
+</div>
 ```
 
 der Part wird rauskopiert und bildet den "Umrand" eurer Programmierung. Der Teil nach dem col kann rausgelöscht werden nach dem Kopieren, sonst habt ihr ggf. ungewollte Stylings.
