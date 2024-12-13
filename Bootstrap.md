@@ -18,7 +18,7 @@ Jemand möchte das Kontaktformular bauen, sucht sich den Part in der vue mit Kon
 </div>
 ```
 
-der Part wird rauskopiert und bildet den "Umrand" eurer Programmierung. Der Teil nach dem col kann rausgelöscht werden nach dem Kopieren, sonst habt ihr ggf. ungewollte Stylings.
+der Part wird rauskopiert und bildet den "Umrand" eurer Programmierung. Der Teil nach dem col-xx kann rausgelöscht werden nach dem Kopieren, sonst habt ihr ggf. ungewollte Stylings.
 
 Das Gridsystem in Grid funktionert nämlich auf folgende Weise:
 
