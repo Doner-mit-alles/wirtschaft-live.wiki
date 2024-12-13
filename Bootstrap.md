@@ -45,7 +45,7 @@ Wenn ihr zwei gleich große Spalten wollt setzt ihr col-6 und col-6, weil 6 + 6 
 
 ![image](https://github.com/user-attachments/assets/70d15a69-46d9-4bf8-af33-0c721692a705)
 
-_Achtung: auch wenn ihr nur eine Spalte habt (also 100%, setzt ihr bitte trotzdem col-12, je nachdem ob ihr Anpassungen auf der mobilen Seite habt oder nicht
+_Achtung: auch wenn ihr nur eine Spalte habt (also 100%), setzt ihr bitte trotzdem col-12, je nachdem ob ihr Anpassungen auf der mobilen Seite habt oder nicht
 
 Der container muss nicht nochmal gesetzt werden, was benötigt wird sind die row mit den cols. Das ist deshalb so weil wir bereits einen container in der App.vue haben:
 
