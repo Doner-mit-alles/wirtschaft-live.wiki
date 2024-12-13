@@ -57,7 +57,7 @@ Der container muss nicht nochmal gesetzt werden, was benötigt wird sind die row
 </main>
 ```
 
-Hinter diesen "Abkürzungen" steckt übrigens eine Menge CSS. Eine row setzt zum Beispiel plus weitere schöne Sachen:
+Hinter diesen "Abkürzungen" steckt übrigens eine Menge CSS. Eine row setzt zum Beispiel (plus weitere schöne Sachen):
 
 ```
 display: flex;
